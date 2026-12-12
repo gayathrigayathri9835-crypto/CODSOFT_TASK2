@@ -10,7 +10,7 @@ The Student Grade Calculator is a web-based application developed using HTML, CS
 
 ## ✨ Features
 
-- User-friendly and responsive interface.
+- User-friendly interface.
 - Easy marks entry.
 - Automatic total marks calculation.
 - Percentage calculation.
@@ -20,38 +20,37 @@ The Student Grade Calculator is a web-based application developed using HTML, CS
 ## 🛠️ Technologies Used
 
 - **HTML5** – Structure of the application.
-- **CSS3** – Styling and user interface design.
+- **CSS3** – Styling and user interface.
 - **JavaScript** – Calculation and functionality.
 
 ## 📂 Project Structure
 
 ```text
 StudentGradeCalculator/
-│
 ├── index.html
 ├── style.css
 ├── script.js
 └── README.md
 ```
 
-## 🚀 How to Run the Project
+## 🚀 How to Run
 
 1. Clone or download this repository.
 2. Open the project folder in Visual Studio Code.
 3. Open `index.html` in your browser.
-4. Enter the required student marks.
+4. Enter the required marks.
 5. Click the Calculate button.
-6. View the calculated total, percentage, and grade.
+6. View the calculated result.
 
 ## 🎥 Demo Video
 
 Watch the complete project demonstration:
 
-[▶️ Click Here to Watch Demo Video](https://drive.google.com/file/d/1s7_JRbOFKEq45fJ4FDc9ygM-TEva9l02/view?usp=drivesdk)
+[▶️ Watch Project Demo Video](https://drive.google.com/file/d/1HjZBd4Gmne9elZufngcrWajjpc0sYo_d/view?usp=drivesdk)
 
 ## 🎯 Project Objective
 
-The main objective of this project is to simplify the grade calculation process and help students understand their academic performance through an easy-to-use web application.
+The main objective is to simplify the grade calculation process and help students understand their academic performance through an easy-to-use web application.
 
 ## 🔮 Future Enhancements
 
@@ -66,4 +65,5 @@ The main objective of this project is to simplify the grade calculation process 
 
 ## 📄 License
 
-This project is created for educational and learning purposes.                                                                              
+This project is created for educational and learning purposes.
+
