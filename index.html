@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grade Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>Student Grade Calculator</h1>
+        <p>Calculate your academic performance</p>
+    </div>
+
+    <form id="gradeForm">
+        <label>Student Name</label>
+        <input type="text" id="studentName"
+               placeholder="Enter your name" required>
+
+        <div class="subjects">
+            <div>
+                <label>Subject 1</label>
+                <input type="number" class="marks"
+                       placeholder="Enter marks (0-100)" min="0" max="100" required>
+            </div>
+            <div>
+                <label>Subject 2</label>
+                <input type="number" class="marks"
+                       placeholder="Enter marks (0-100)" min="0" max="100" required>
+            </div>
+            <div>
+                <label>Subject 3</label>
+                <input type="number" class="marks"
+                       placeholder="Enter marks (0-100)" min="0" max="100" required>
+            </div>
+            <div>
+                <label>Subject 4</label>
+                <input type="number" class="marks"
+                       placeholder="Enter marks (0-100)" min="0" max="100" required>
+            </div>
+            <div>
+                <label>Subject 5</label>
+                <input type="number" class="marks"
+                       placeholder="Enter marks (0-100)" min="0" max="100" required>
+            </div>
+        </div>
+
+        <button type="submit">Calculate Grade</button>
+        <button type="reset" class="reset">Reset</button>
+    </form>
+
+    <div id="result" class="result hidden">
+        <h2>Student Result</h2>
+        <p id="nameResult"></p>
+        <p id="totalResult"></p>
+        <p id="percentageResult"></p>
+        <p id="gradeResult"></p>
+        <p id="statusResult"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
